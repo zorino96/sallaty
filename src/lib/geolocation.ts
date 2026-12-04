@@ -8,7 +8,9 @@ export type GeoPermission = 'granted' | 'denied';
 export async function requestGeoPermission(): Promise<GeoPermission> {
   if (Capacitor.isNativePlatform()) {
     try {
-      const status = await Geolocation.requestPermissions({ permissions: ['location'] });
+      // Approximate only — Android declares no precise-location permission, and
+      // asking for the 'location' alias would require it.
+      const status = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] });
       return status.location === 'granted' || status.coarseLocation === 'granted' ? 'granted' : 'denied';
     } catch {
       return 'denied';
@@ -26,6 +28,9 @@ export async function getCurrentCoords(timeoutMs = 10_000): Promise<Coords | nul
       const perm = await requestGeoPermission();
       if (perm !== 'granted') return null;
       const pos = await Geolocation.getCurrentPosition({
+        // Still true with only the approximate permission: it lets Android use GPS
+        // when network location is unavailable, and the fix is coarsened anyway.
+        // With false the request timed out on a device that had GPS alone.
         enableHighAccuracy: true,
         timeout: timeoutMs,
         maximumAge: 0,
