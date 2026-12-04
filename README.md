@@ -11,7 +11,7 @@ A Muslim prayer-times PWA with Kurdish-Sorani and Arabic UI, packaged for Androi
 | Styling      | Tailwind CSS 3.4 with custom theme tokens (gold/cream/teal/sky-*) and the **Rabar** Kurdish font |
 | Calculations | [`adhan`](https://github.com/batoulapps/adhan-js) — Umm-al-Qura / MWL / Karachi / Egyptian / Turkey / Tehran |
 | Hijri dates  | native `Intl.DateTimeFormat('ar-IQ-u-ca-islamic-umalqura')` |
-| Geolocation  | `navigator.geolocation` + bigdatacloud reverse-geocode |
+| Geolocation  | `navigator.geolocation` + nearest bundled city for the name |
 | Native shell | Capacitor 6 (Android) — plugins: `app`, `local-notifications`, `splash-screen`, `status-bar` |
 | Icons        | `lucide-react` |
 | State        | React Context (`AppProvider`) + `localStorage` (prefix `selati.`) |
@@ -63,7 +63,7 @@ src/
                            notifications, calc method, madhab, getTimes
     i18n.ts                ku + ar dictionaries (200+ keys, verbatim)
     prayerTimes.ts         adhan integration + skyPeriod helpers
-    geolocation.ts         getCurrentPosition + reverseGeocode + qibla
+    geolocation.ts         getCurrentPosition + qibla
     storage.ts             selati.* localStorage helpers
     types.ts               Prayer enum (recovered) + shared types
 recovered/                 the original APK + reverse-engineering artifacts

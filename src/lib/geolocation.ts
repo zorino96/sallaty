@@ -51,29 +51,6 @@ export async function getCurrentCoords(timeoutMs = 10_000): Promise<Coords | nul
   });
 }
 
-export async function reverseGeocode(coords: Coords, lang: 'ku' | 'ar' = 'ar'): Promise<string | undefined> {
-  const url =
-    `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${coords.lat}` +
-    `&longitude=${coords.lng}&localityLanguage=${lang === 'ku' ? 'ar' : 'ar'}`;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 6_000);
-  try {
-    const res = await fetch(url, { signal: controller.signal });
-    if (!res.ok) return undefined;
-    const json = (await res.json()) as {
-      city?: string;
-      locality?: string;
-      principalSubdivision?: string;
-      countryName?: string;
-    };
-    return json.city || json.locality || json.principalSubdivision || json.countryName;
-  } catch {
-    return undefined;
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
 // Great-circle bearing from `from` to Kaaba (Mecca).
 const KAABA = { lat: 21.4225, lng: 39.8262 };
 

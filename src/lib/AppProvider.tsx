@@ -2,7 +2,7 @@
 
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { dictionaries, type Lang, type StringKey } from './i18n';
-import { getCurrentCoords, reverseGeocode } from './geolocation';
+import { getCurrentCoords } from './geolocation';
 import { computeDailyTimes, DEFAULT_COORDS } from './prayerTimes';
 import {
   bangTimesFromData,
@@ -251,12 +251,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setCoords(result);
     storage.set('coords', result);
     setGeoStatus('granted');
-    const detected = await reverseGeocode(result, lang).catch(() => undefined);
-    if (detected) {
-      setCity(detected);
-      storage.set('city', detected);
-    }
-  }, [lang]);
+    // Name the place from the bundled city list, so the coordinates stay on the
+    // device. Outside the covered region there is no name, and a previous one
+    // would be wrong, so it is cleared.
+    const near = nearestBangCity(result, await loadBangIndex());
+    setCity(near?.city.nameKu);
+    if (near) storage.set('city', near.city.nameKu);
+    else storage.remove('city');
+  }, []);
 
   const enableNotifications = useCallback(async () => {
     const perm = await requestNotifPermission();
