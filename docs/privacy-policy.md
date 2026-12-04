@@ -1,6 +1,6 @@
 # Privacy Policy — سەڵاتی (Sallaty)
 
-**Last updated: 16 August 2026**
+**Last updated: 4 December 2026**
 
 > Published at <https://zorino96.github.io/sallaty/>, from `docs/index.html`.
 > Keep the two in step: this file is the readable source, that one is what the
@@ -13,37 +13,33 @@ what the app does and does not do with your information.
 
 ## کورتەی کوردی
 
-سەڵاتی **هیچ زانیارییەکی کەسیت کۆناکاتەوە و بۆ هیچ شوێنێک نانێرێت**.
+**ئێمە هیچ زانیارییەکی کەسیت کۆناکەینەوە.**
 
 - هیچ هەژمارێک (account) پێویست نییە.
-- هیچ سێرڤەرێکی ئێمە نییە — هەموو زانیارییەکان تەنها لەناو مۆبایلەکەی خۆتدا دەمێننەوە.
-- شوێنەکەت (GPS) تەنها لەناو مۆبایلەکەدا بەکاردێت بۆ دیاریکردنی کاتی نوێژ و ئاراستەی قیبلە — بۆ دەرەوە نانێردرێت.
+- هیچ سێرڤەرێکی ئێمە نییە — هەڵبژاردە و تۆمارەکانت تەنها لەناو مۆبایلەکەی خۆتدا دەمێننەوە.
+- شوێنەکەت بۆ دیاریکردنی کاتی نوێژ و ئاراستەی قیبلە لەناو مۆبایلەکەدا بەکاردێت، و ناگاتە لای ئێمە. کاتێک پەڕەی مزگەوتە نزیکەکان دەکەیتەوە، کۆردیناتەکان دەنێردرێن بۆ سێرڤەرەکانی OpenStreetMap بۆ دۆزینەوەی مزگەوت. وەشانە کۆنەکان (ئەندرۆید تا 1.0.8 و ئایفۆن تا 1.0.5) بۆ دۆزینەوەی ناوی شار دەینێرن بۆ BigDataCloud.
 - ئەگەر ئەپەکە بسڕیتەوە، هەموو زانیارییەکان لەگەڵیدا دەسڕێنەوە.
-- ئەپەکە ڕیکلامی بچووکی بانەر (Google AdMob) پیشان دەدات لە خوارەوەی شاشەکەدا —
-  هەرگیز بە شێوەی تەواوپەڕە یان پچڕێنەر، و هەرگیز ناوەڕۆک دانانوقێنێت.
-  **لەکاتی بانگدا هیچ ڕیکلامێک پیشان نادرێت.** گووگڵ بۆ ڕیکلام
-  ناسنامەی ڕیکلامی ئامێرەکەت بەکاردەهێنێت؛ ئێمە ئەو زانیارییەمان پێناگات.
+- ئەپەکە **هیچ ڕیکلامێک پیشان نادات** و هیچ ناسنامەیەکی ڕیکلامی ئامێرەکەت
+  بەکارناهێنێت.
 
 ## ملخّص بالعربية
 
-تطبيق سَلاتي **لا يجمع أي بيانات شخصية ولا يرسلها إلى أي جهة**.
+**نحن لا نجمع أي بيانات شخصية عنك.**
 
 - لا يتطلّب أي حساب.
-- لا نملك أي خادم — تبقى جميع البيانات على هاتفك فقط.
-- يُستخدم موقعك (GPS) داخل الهاتف فقط لتحديد أوقات الصلاة واتجاه القبلة، ولا يُرسل إلى الخارج.
+- لا نملك أي خادم — تبقى اختياراتك وسجلاتك على هاتفك فقط.
+- يُستخدم موقعك داخل الهاتف لتحديد أوقات الصلاة واتجاه القبلة، ولا يصل إلينا. عند فتح صفحة المساجد القريبة تُرسل الإحداثيات إلى خوادم OpenStreetMap للبحث عن المساجد. الإصدارات الأقدم (أندرويد حتى 1.0.8 وآيفون حتى 1.0.5) ترسلها أيضاً إلى BigDataCloud لمعرفة اسم المدينة.
 - عند حذف التطبيق تُحذف جميع البيانات معه.
-- يعرض التطبيق إعلان بانر صغيرًا (Google AdMob) أسفل الشاشة — ولا يعرض أبدًا
-  إعلانات ملء الشاشة أو مقاطعة، ولا يغطي المحتوى. **ولا يظهر أي إعلان أثناء
-  رفع الأذان.** تستخدم جوجل معرّف الإعلان الخاص بجهازك؛ ولا تصلنا تلك البيانات.
+- **لا يعرض التطبيق أي إعلانات**، ولا يستخدم معرّف الإعلان الخاص بجهازك.
 
 ---
 
 ## 1. Information we collect
 
 **We do not collect any personal data.** Sallaty has no user accounts, no
-analytics, and no backend server operated by us. We cannot see who you are or
-how you use the app. The only third-party component is the Google AdMob advert
-SDK, described in section 6.
+analytics, no advertising, and no backend server operated by us. We cannot see
+who you are or how you use the app. Sections 3 and 5 list the requests the app
+makes to other services.
 
 ## 2. Information stored on your device
 
@@ -61,11 +57,26 @@ Deleting the app deletes all of this.
 
 ## 3. Location
 
-If you grant location permission, the app reads your approximate coordinates to
-pick the nearest city's official prayer times and to compute the qibla bearing.
-This happens entirely **on the device**. Location is never uploaded to us or
-shared with third parties. You may refuse the permission and instead choose your
-city manually — the app works fully either way.
+If you grant location permission, the app uses your location to pick the nearest
+city's official prayer times and to compute the qibla bearing. This happens on
+the device, and **we never receive your location**. From version 1.0.8 the
+Android app asks only for approximate location.
+
+Your location does leave the device in these cases:
+
+- **Nearby mosques.** Opening that screen sends your coordinates to public
+  OpenStreetMap search servers (overpass-api.de, overpass.kumi.systems,
+  overpass.openstreetmap.fr) to list the mosques around you.
+- **Maps links.** If you choose to open a mosque or a search in Google Maps or
+  Apple Maps, the location is passed to that app, under its own privacy policy.
+- **City name, older versions only.** Android versions up to 1.0.8 and iPhone
+  versions up to 1.0.5 send your coordinates to BigDataCloud
+  (api.bigdatacloud.net) to look up the city name. Newer versions work this out
+  on the device.
+
+No name, account or advertising identifier is attached to these requests. As
+with any internet request, the receiving service can see your IP address. You
+may refuse the permission and choose your city manually instead.
 
 ## 4. Notifications and alarms
 
@@ -75,40 +86,29 @@ network connection is involved.
 
 ## 5. Network use
 
-The app is designed to work **fully offline**. Prayer times for the supported
-cities, the Qur'an text, translations and adhan audio are all bundled inside the
-app. The app may optionally contact the public website **amozhgary.tv** to refresh
-official prayer times for a new year. This request contains no personal data.
-If you open "nearby mosques", the app hands the request to your maps app, which
-is governed by its own privacy policy.
+Prayer times for the supported cities, the Qur'an text, translations and adhan
+audio are bundled inside the app, so its main features work offline. When a
+connection is available the app may also:
 
-## 6. Advertising (Google AdMob)
+- contact **amozhgary.tv** to refresh official prayer times;
+- download fonts from **Google Fonts** and **jsDelivr**;
+- on Android, ask **Google Play** whether a newer version is available;
+- make the location requests described in section 3.
 
-Sallaty shows a small banner advert at the bottom of the screen, provided by
-**Google AdMob**. It is always a banner — never a full-screen or interstitial
-format, and never anything that covers content or interrupts what you are
-doing. **No advert is shown while the adhan is sounding.**
+These services can see your IP address, as with any internet request.
 
-To serve these adverts, Google AdMob may collect and process:
+## 6. Advertising
 
-- your device's **advertising identifier**
-- approximate location derived from IP address, device type and OS version
-- interaction with the advert (views, taps)
+**Sallaty shows no adverts.**
 
-This is handled by Google, not by us — we never receive this data. Google's use
-of it is governed by their own policies:
+Earlier versions carried a single banner supplied by Google AdMob. It was
+removed at the request of the people who use the app, who felt that taking
+advertising revenue from a religious app was not right. The AdMob SDK is no
+longer bundled, the app never reads your device's advertising identifier, and
+no advertising network receives anything from it.
 
-- Google Privacy Policy: <https://policies.google.com/privacy>
-- How Google uses data from apps that use its services:
-  <https://policies.google.com/technologies/partner-sites>
-
-**Your choices.** In the European Economic Area and the UK the app shows a
-consent form before any personalised advert is served, and you may refuse.
-On any device you can limit or reset the advertising identifier in your system
-settings (Android: *Settings → Google → Ads*; iOS: *Settings → Privacy &
-Security → Tracking*).
-
-We use **no analytics and no other tracking SDKs**.
+We use **no analytics and no other tracking SDKs** either. Sallaty has no
+revenue model: it is given away.
 
 ## 7. Children
 
